@@ -1,0 +1,29 @@
+name: 同步最新一期视频
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # 每天北京时间 09:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 读 cyxj-videos 最新一期，写进 README
+        run: python3 .github/scripts/update_latest_video.py README.md
+      - name: 有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: 同步最新一期视频"
+            git push
+          fi
