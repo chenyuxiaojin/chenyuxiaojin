@@ -6,16 +6,16 @@
 
 <!-- LATEST-VIDEO:START -->
 <table><tr>
-<td width="38%"><a href="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-08-iq-inversion/"><img src="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-08-iq-inversion/cover.jpg" alt="如何选择正确的模型档位？ 封面"></a></td>
+<td width="38%"><a href="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-workflow/"><img src="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-workflow/cover.jpg" alt="这是我用 AI 做了5个月的视频制作流程 封面"></a></td>
 <td>
 
-**最新一期视频** · 2026-10-08
+**最新一期视频** · 2026-10-13
 
-### [如何选择正确的模型档位？](https://chenyuxiaojin.github.io/cyxj-videos/2026-10-08-iq-inversion/)
+### [这是我用 AI 做了5个月的视频制作流程](https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-workflow/)
 
-片子里的特效开的哪一档？12 段全是 Opus 5.5 用 claude -p 写代码做的：9 段 high、2 段 medium、1 段 xhigh，没有一段开 max。逐段公开档位、耗时、花费。
+讲我怎么做视频的这条片，自己也是这么做出来的：8 段画面每段一个 claude -p 重做，整条改成 4:3，后期在达芬奇里由 AI 用脚本完成。每段重做前、-p 版、成片三版对照，附给 -p 的提示词。
 
-[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/cyxj-videos/2026-10-08-iq-inversion/) · [全部期数](https://chenyuxiaojin.github.io/cyxj-videos/)
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-workflow/) · [全部期数](https://chenyuxiaojin.github.io/cyxj-videos/)
 
 </td>
 </tr></table>
