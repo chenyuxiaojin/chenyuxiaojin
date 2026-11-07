@@ -6,16 +6,16 @@
 
 <!-- LATEST-VIDEO:START -->
 <table><tr>
-<td width="38%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-10-13-workflow/"><img src="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-workflow/cover.jpg" alt="这是我用 AI 做了5个月的视频制作流程 封面"></a></td>
+<td width="38%"><a href="https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/"><img src="https://chenyuxiaojin.github.io/cyxj-videos/2026-10-13-claude-code-mods/cover.jpg" alt="给 Claude 页面换一个皮肤：Claude Code Mods 封面"></a></td>
 <td>
 
-**最新一期视频** · 2026-10-13
+**最新一期视频** · 2026-11-06
 
-### [这是我用 AI 做了5个月的视频制作流程](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-workflow/)
+### [给 Claude 页面换一个皮肤：Claude Code Mods](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/)
 
-讲我怎么做视频的这条片，自己也是这么做出来的：8 段画面每段一个 claude -p 重做，整条改成 4:3，后期在达芬奇里由 AI 用脚本完成。每段重做前、-p 版、成片三版对照，附给 -p 的提示词。
+片子里演示的 mod，是 AI 在后台开一个干净的 Claude Code、一句话当场做出来再自己录下来的；19 段画面交给 9 个子 agent 同时做，第一版就交了。附视频里的提示词和 8 个 mod 下载。
 
-[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-workflow/) · [全部期数](https://chenyuxiaojin.github.io/cyxj-videos/)
+[看这期是怎么做出来的 →](https://chenyuxiaojin.github.io/vibevideo/2026-10-13-claude-code-mods/) · [全部期数](https://chenyuxiaojin.github.io/cyxj-videos/)
 
 </td>
 </tr></table>
