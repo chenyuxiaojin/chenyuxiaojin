@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""把 cyxj-videos README 里的「最新一期」同步到主页 README 的标记块之间。"""
+"""把 vibevideo README 里的「最新一期」同步到主页 README 的标记块之间。"""
 import re, sys, urllib.request, pathlib
 
-SRC = "https://raw.githubusercontent.com/chenyuxiaojin/cyxj-videos/main/README.md"
-PAGES = "https://chenyuxiaojin.github.io/cyxj-videos/"
+SRC = "https://raw.githubusercontent.com/chenyuxiaojin/vibevideo/main/README.md"
+PAGES = "https://chenyuxiaojin.github.io/vibevideo/"
+REPO = "https://github.com/chenyuxiaojin/vibevideo"
 START, END = "<!-- LATEST-VIDEO:START -->", "<!-- LATEST-VIDEO:END -->"
 
 def fetch(url):
@@ -26,16 +27,16 @@ def parse(md):
 def block(v):
     return f"""{START}
 <table><tr>
-<td width="38%"><a href="{v['link']}"><img src="{v['cover']}" alt="{v['title']} 封面"></a></td>
+<td width="38%"><a href="{REPO}"><img src="{v['cover']}" alt="{v['title']} 封面"></a></td>
 <td>
 
 **最新一期视频** · {v['date']}
 
-### [{v['title']}]({v['link']})
+### [{v['title']}]({REPO})
 
 {v['blurb']}
 
-[看这期是怎么做出来的 →]({v['link']}) · [全部期数]({PAGES})
+[进仓库看这期是怎么做出来的 →]({REPO}) · [网页版]({v['link']})
 
 </td>
 </tr></table>

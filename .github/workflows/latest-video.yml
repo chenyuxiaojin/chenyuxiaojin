@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 读 cyxj-videos 最新一期，写进 README
+      - name: 读 vibevideo 最新一期，写进 README
         run: python3 .github/scripts/update_latest_video.py README.md
       - name: 有变化才提交
         run: |
