@@ -29,17 +29,17 @@
 
 | 项目 | 是什么 |
 |---|---|
-| [cyxj-groksearch](https://github.com/chenyuxiaojin/cyxj-groksearch) | 给 Claude Code 使用的 MCP Server：Grok 搜索 + Tavily 抓取 + Firecrawl 截图，多 Key 故障转移 |
 | [xiaochen-skills](https://github.com/chenyuxiaojin/xiaochen-skills) | Claude Code 插件市场：视频生产、内容发布、Obsidian 知识管理和 GEO 等真实工作流（插件数量以仓库为准） |
-| [vibevideo](https://github.com/chenyuxiaojin/vibevideo) | 用 Claude Code 做视频：每期怎么做的都放在这，用的模型、提示词、花了多少钱（[网页版](https://chenyuxiaojin.github.io/vibevideo/)） |
-| [cyxj-notch](https://github.com/chenyuxiaojin/cyxj-notch) | MacBook 刘海上的 Claude Code 面板：鼠标一指，看到额度、开着的对话、任务进度、缓存倒计时和待办；5 个 Claude Code mod 随仓附带，已收录进 [awesome-claude-code-mods](https://mods.aidojo.si/) 目录 |
-| [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter) | 用 Claude Code 指挥 Remotion 出视频的工作台脚手架：三层架构 + hooks + skills |
+| [cyxj-groksearch](https://github.com/chenyuxiaojin/cyxj-groksearch) | 给 Claude Code 使用的 MCP Server：Grok 搜索 + Tavily 抓取 + Firecrawl 截图，多 Key 故障转移 |
 | [DropKit](https://github.com/chenyuxiaojin/DropKit) | SwiftUI 编写的 macOS 文件架与剪贴板工具，已上架 [Mac App Store](https://apps.apple.com/app/dropkit-clipboard/id6778846792) |
-| [cyxj-hyperframes](https://github.com/chenyuxiaojin/cyxj-hyperframes) | HTML + GSAP 视频工程与工具包，配合 Claude Code 制作教程视频 |
 | [WaterBreak](https://github.com/chenyuxiaojin/waterbreak) | 陈与小金制作的 macOS 喝水与站立提醒：屏幕亮起解锁后每 20 分钟全屏提醒，支持 Apple Silicon 下载和源码构建 |
+| [cyxj-hyperframes](https://github.com/chenyuxiaojin/cyxj-hyperframes) | HTML + GSAP 视频工程与工具包，配合 Claude Code 制作教程视频 |
+| [cyxj-remotion-starter](https://github.com/chenyuxiaojin/cyxj-remotion-starter) | 用 Claude Code 指挥 Remotion 出视频的工作台脚手架：三层架构 + hooks + skills |
+| [vibevideo](https://github.com/chenyuxiaojin/vibevideo) | 用 Claude Code 做视频：每期怎么做的都放在这，用的模型、提示词、花了多少钱（[网页版](https://chenyuxiaojin.github.io/vibevideo/)） |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | DaVinci Resolve 的 MCP Server；达芬奇 agent 剪辑 |
 | [video-agent-skills](https://github.com/chenyuxiaojin/video-agent-skills) | 从调研、脚本、分镜到时间线交付的多 Agent 视频生产技能集合 |
 | [obsidian-llm-translate](https://github.com/chenyuxiaojin/obsidian-llm-translate) | 已上架 [Obsidian 官方社区插件目录](https://community.obsidian.md/plugins/llm-translate) 的多模型翻译插件 |
-| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | DaVinci Resolve 的 MCP Server；达芬奇 agent 剪辑 |
+| [cyxj-notch](https://github.com/chenyuxiaojin/cyxj-notch) | MacBook 刘海上的 Claude Code 面板：鼠标一指，看到额度、开着的对话、任务进度、缓存倒计时和待办；5 个 Claude Code mod 随仓附带，已收录进 [awesome-claude-code-mods](https://mods.aidojo.si/) 目录 |
 
 完整项目清单和中文说明：[blog.xiaochens.com/projects](https://blog.xiaochens.com/projects/)
 
